@@ -1,6 +1,6 @@
 # 📰 RAG News Assistant
 
-A Retrieval-Augmented Generation (RAG)** based News Assistant that allows users to search and retrieve relevant news headlines using semantic similarity.
+A Retrieval-Augmented Generation (RAG) based News Assistant that allows users to search and retrieve relevant news headlines using semantic similarity.
 
 ---
 
@@ -26,10 +26,10 @@ This project implements a simple RAG pipeline where:
 
 ## 🛠️ Tech Stack
 
-* **Python**
-* **Flask**
-* **Sentence Transformers**
-* **NumPy & Pandas**
+* Python
+* Flask
+* Sentence Transformers
+* NumPy & Pandas
 
 ---
 
