@@ -89,7 +89,7 @@ AI
 
 ---
 
-## 📊 Example Output
+## 📊 Output
 
 ```
 Top relevant news:
