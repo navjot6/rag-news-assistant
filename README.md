@@ -30,6 +30,17 @@ This project implements a simple RAG pipeline where:
 * Flask
 * Sentence Transformers
 * NumPy & Pandas
+* Endee (Docker)
+
+---
+## 🔗 Endee Integration
+
+This project is built using the concepts of the Endee Vector Database.
+
+- Used for: Semantic Search & Retrieval
+- Base Repository: https://github.com/endee-io/endee
+
+Endee helps in efficient vector storage and similarity search for building RAG (Retrieval-Augmented Generation) applications.
 
 ---
 
@@ -55,10 +66,19 @@ rag-news-assistant/
 ### 1️⃣ Clone the repository
 
 ```
-git clone https://github.com/YOUR_USERNAME/rag-news-assistant.git
+git clone https://github.com/navjot6/rag-news-assistant.git
 cd rag-news-assistant
 ```
 
+---
+
+### 2️⃣ Setup Endee (Vector Database)
+
+Make sure you have Docker installed, then run:
+docker pull endee/endee
+docker run -p 8000:8000 endee/endee
+
+This will start the Endee vector database locally.
 ### 2️⃣ Install dependencies
 
 ```
